@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creator page</title>
+<meta name="description" content="Text games by Adam Kauwe. Play the Drifting Coffin demo and see what's coming next.">
+<meta name="theme-color" content="#161A1F">
+<meta property="og:title" content="Text games by Adam Kauwe">
+<meta property="og:description" content="Play the Drifting Coffin demo and see what's coming next.">
+<meta property="og:image" content="https://adamkauwe3-eng.github.io/art/drifting-coffin.jpg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Saira+Condensed:wght@600;700&display=swap">
+<style>
+:root{color-scheme:dark;--ground:#161A1F;--deep:#0F1215;--line:#3B444D;--ink:#E8E6DE;--soft:#B4BCC2;--bone:#F3EFE3;--brass:#E3C68D;--title:"Saira Condensed",Impact,"Arial Narrow",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--deep);color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible",Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;font-family:var(--title);color:var(--bone);line-height:1.05;text-wrap:balance}
+p{margin:0}img{display:block;max-width:100%;height:auto}
+a{color:var(--brass);text-underline-offset:4px}a:hover{color:#F4E2BC}
+a:focus-visible{outline:3px solid var(--bone);outline-offset:4px;border-radius:2px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 max(20px,4%)}
+.docs{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.docs a{display:grid;grid-template-columns:2fr 3fr;gap:2px 32px;padding:17px 0;border-top:1px solid var(--line);text-decoration:none}
+.docs b{text-decoration:underline}.docs span{color:var(--soft)}
+@media(max-width:700px){.docs a{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:relative;min-height:min(74vh,500px);display:flex;align-items:flex-end;overflow:hidden;background:#26303A}
+.top canvas{position:absolute;inset:0;width:100%;height:100%}
+.top::after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(to top,var(--ground) 6%,transparent)}
+.top .wrap{position:relative;z-index:1;width:100%;padding-bottom:34px}
+.top h1{font-size:clamp(58px,15vw,92px);font-weight:700;line-height:.95}
+.top p{margin-top:12px;font-size:19px;max-width:34em}
+</style>
+<header class="top">
+<canvas id="map" aria-hidden="true"></canvas>
+<div class="wrap">
+<h1>Creator page</h1>
+<p>Text games by Adam Kauwe. The AI writes the story, and code keeps it true.</p>
+</div>
+</header>
+
+<style>
+main{background:var(--ground)}
+#drifting-coffin{padding:40px 0 72px}
+.feature{display:grid;grid-template-columns:3fr 2fr;gap:26px 48px;align-items:center}
+.feature>a img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
+.feature div{display:grid;gap:16px;justify-items:start}
+.feature h2 img{width:100%;max-width:420px}
+.quiet{color:var(--soft)}
+.go{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.play{display:inline-flex;align-items:center;min-height:54px;padding:0 30px;border-radius:4px;background:var(--brass);color:#1B1710;font:700 25px/1 var(--title);text-decoration:none}
+.play:hover{background:#F0D9A8;color:#1B1710}
+#drifting-coffin h3{font-size:29px;font-weight:600;margin:50px 0 12px}
+@media(max-width:820px){.feature{grid-template-columns:1fr}}
+</style>
+<main><div class="wrap">
+<section id="drifting-coffin">
+<div class="feature">
+<a href="https://adamkauwe3-eng.github.io/Drifting-coffin-demo/" tabindex="-1" aria-hidden="true"><img src="art/drifting-coffin.jpg" alt=""></a>
+<div>
+<h2><img src="art/drifting-coffin-logo.webp" alt="Drifting Coffin" width="1130" height="170"></h2>
+<p>Survival horror on a drifting freighter. You type what you do, and how well you know what you’re doing is how good your character is at it.</p>
+<p class="quiet">The demo covers two decks and runs in your browser. You bring your own AI model.</p>
+<p class="go"><a class="play" href="https://adamkauwe3-eng.github.io/Drifting-coffin-demo/">Play the demo</a><span class="quiet">Rated M17</span></p>
+</div>
+</div>
+<h3>Drifting Coffin documents</h3>
+<ul class="docs">
+<li><a href="https://claude.ai/artifact/Q4ao4KQfyQgbmRzuXo2Kmq"><b>How it works</b><span>The full rules, the Major’s two spectrums and what the tests found.</span></a></li>
+<li><a href="https://claude.ai/artifact/HhsNtWkuLRjeiyH6H6dcm5"><b>Declaration of original rules and systems</b><span>The systems I put forward as my own work, and why the record exists.</span></a></li>
+</ul>
+</section>
+
+<style>
+#projected-projects{padding-bottom:84px}
+#projected-projects h2{font-size:clamp(46px,11vw,60px);font-weight:700;margin-bottom:22px}
+.games{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:36px}
+.games article{display:grid;gap:14px;align-content:start}
+.poster{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:4px}
+.games h3{font-size:31px;font-weight:600;margin-bottom:8px}
+@media(max-width:700px){.games{grid-template-columns:1fr;gap:26px}.games article{grid-template-columns:38% 1fr;gap:16px}.games h3{font-size:28px}}
+</style>
+<section id="projected-projects">
+<h2>Projected projects</h2>
+<ul class="docs">
+<li><a href="https://claude.ai/artifact/ApHwCGwMEYwxkn5uS3WDmL"><b>What I want to build</b><span>The plan for each game, and what code and the AI each handle.</span></a></li>
+</ul>
+<div class="games">
+<article>
+<img class="poster" src="art/battle-royale-10.svg" alt="" width="400" height="600" loading="lazy">
+<div><h3>Battle Royale #10</h3>
+<p>A ten-day death game between ten legends, spread across ten districts.</p></div>
+</article>
+<article>
+<img class="poster" src="art/oriaus-war.svg" alt="" width="400" height="600" loading="lazy">
+<div><h3>Oriaus War</h3>
+<p>Command a squad of mech pilots from a projected 3D map. You type the orders, and each pilot moves on their own. The ones you lose stay lost.</p></div>
+</article>
+<article>
+<img class="poster" src="art/cold-fist.svg" alt="" width="400" height="600" loading="lazy">
+<div><h3>Cold Fist: an Oriaus War story</h3>
+<p>The same war from the other side, and this time you’re in the cockpit. Your machine needs constant upkeep, and every day in the field wears it down.</p></div>
+</article>
+</div>
+</section>
+</div></main>
+
+<style>
+footer{padding:30px 0 42px;font-size:15px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:4px 36px}
+</style>
+<footer><div class="wrap">
+<span>Creator and director: Adam Kauwe</span>
+<span>Coding and line art: Claude, by Anthropic</span>
+<span>Drifting Coffin art: GPT, by OpenAI</span>
+</div></footer>
+
+<script>
+{ // Contour lines behind the title
+  const c = document.getElementById("map"), hills = [[.18, .3, .16, 1], [.62, .22, .2, 1.25], [.84, .62, .17, .9], [.4, .75, .22, .8], [.95, .08, .14, .8], [.05, .9, .16, .7]];
+  const draw = () => {
+    const w = c.clientWidth, h = c.clientHeight, r = Math.min(devicePixelRatio || 1, 2), s = 7; if (!w) return;
+    c.width = w * r; c.height = h * r; const g = c.getContext("2d"); g.scale(r, r);
+    const wide = Math.max(w, 720), at = (x, y) => hills.reduce((t, [a, b, z, k]) => t + k * Math.exp(-(((x / wide - a) ** 2) + ((y / wide - b * h / wide) ** 2)) / (z * z)), 0) + .05 * Math.sin(x / 60) * Math.cos(y / 47);
+    const cols = Math.ceil(w / s) + 1, rows = Math.ceil(h / s) + 1, v = Array.from({ length: rows }, (_, j) => Array.from({ length: cols }, (_, i) => at(i * s, j * s)));
+    for (let n = 1; n < 17; n++) {
+      const L = n * .085; g.beginPath(); g.strokeStyle = n % 4 ? "rgba(160,184,196,.28)" : "rgba(227,198,141,.55)"; g.lineWidth = n % 4 ? 1 : 1.4;
+      for (let j = 0; j < rows - 1; j++) for (let i = 0; i < cols - 1; i++) {
+        const q = [v[j][i], v[j][i + 1], v[j + 1][i + 1], v[j + 1][i]], P = [[i, j], [i + 1, j], [i + 1, j + 1], [i, j + 1]], hit = [];
+        for (let k = 0; k < 4; k++) { const a = q[k], b = q[(k + 1) % 4]; if (a < L !== b < L) { const t = (L - a) / (b - a), A = P[k], B = P[(k + 1) % 4]; hit.push([(A[0] + t * (B[0] - A[0])) * s, (A[1] + t * (B[1] - A[1])) * s]); } }
+        for (let k = 0; k + 1 < hit.length; k += 2) { g.moveTo(...hit[k]); g.lineTo(...hit[k + 1]); }
+      }
+      g.stroke();
+    }
+  };
+  const watch = new ResizeObserver(draw); watch.observe(c);
+}
+</script>
+</body>
+</html>
